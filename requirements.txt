@@ -1,0 +1,8 @@
+# Project dependencies
+fastapi
+uvicorn
+python-dotenv
+pydantic
+google-generativeai
+streamlit
+requests

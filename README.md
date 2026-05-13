@@ -1,15 +1,68 @@
-# Patient Triage Care Project
+# AI Patient Triage & Care Routing System
 
-## Project Description
-This is a patient triage care application built with Python backend and Streamlit frontend.
+An AI-powered healthcare triage prototype built using:
 
-## Project Structure
-- **backend/**: Flask/FastAPI backend application
-- **frontend/**: Streamlit frontend application
-- **requirements.txt**: Project dependencies
+- FastAPI
+- Streamlit
+- OpenRouter LLM Integration
+- Rule-based Red Flag Detection
 
-## Setup Instructions
-1. Create a virtual environment
-2. Install dependencies: `pip install -r requirements.txt`
-3. Configure environment variables in `.env`
-4. Run backend and frontend applications
+## Features
+
+- Emergency red-flag detection
+- AI-assisted triage assessment
+- Department routing
+- Capacity handling
+- Report retrieval
+- Streamlit UI
+
+## Tech Stack
+
+- FastAPI
+- Streamlit
+- Python
+- OpenRouter API
+
+# Setup
+
+## Create Virtual Environment
+
+### Windows
+
+```bash
+python -m venv venv
+```
+
+Activate virtual environment:
+
+```bash
+.\venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks execution:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+Then activate again.
+
+---
+
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run Backend
+
+```bash
+python -m uvicorn backend.app:app --reload
+```
+
+## Run Frontend
+
+```bash
+python -m streamlit run frontend/streamlit_app.py
+```
